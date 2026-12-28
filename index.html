@@ -466,23 +466,72 @@
           <!-- Canlı Videoda Kıyafet Tespiti ve Sınıflandırma -->
           <div class="project-card">
             <div class="card-icon">👕</div>
-            <div class="score-badge violet">🔵 Ekip Projesi — Derin Öğrenme Dersi</div>
+            <div class="score-badge violet">🟢 Canlı Demo — Derin Öğrenme Ekip Projesi</div>
             <h3>Canlı Videoda Kıyafet Tespiti</h3>
             <p>
-              Canlı kamera görüntüsünde kıyafetleri gerçek zamanlı tespit edip
-              türlerine ve özelliklerine göre sınıflandıran derin öğrenme
-              sistemi. Üç kişilik ekipte, instance segmentation hattının
-              üzerinde çalışan DINOv2 tabanlı özellik sınıflandırıcısını
-              geliştirdim.
+              Fotoğraf ve canlı kamera görüntüsünde kıyafetleri bulup
+              maskeleyen ve 16 türe ayıran derin öğrenme sistemi: RF-DETR ile
+              tespit, dört DINOv2 modeliyle sınıflandırma. Test setinde %90.9
+              doğruluk ve 0.832 macro-F1; emin olmadığında tür tahmin etmek
+              yerine ana grubu söylüyor. Üç kişilik ekipte DINOv2 tabanlı
+              sınıflandırıcıyı geliştirdim. Demo tarayıcıda çalışıyor,
+              görüntüler cihazdan çıkmıyor.
             </p>
             <div class="card-tags">
               <span class="tag">PyTorch</span>
-              <span class="tag">YOLO</span>
               <span class="tag">RF-DETR</span>
               <span class="tag">DINOv2</span>
+              <span class="tag">ONNX Runtime Web</span>
               <span class="tag">Gerçek Zamanlı</span>
             </div>
+            <a
+              href="https://emirhanoguz0.github.io/clothing-categorization/"
+              target="_blank"
+              class="card-link"
+              >Canlı Demo →</a
+            >
+            <a
+              href="https://github.com/emirhanoguz0/clothing-categorization"
+              target="_blank"
+              class="card-link"
+              >GitHub'da İncele →</a
+            >
           </div>
+
+          <!-- Catan Kazanan Tahmini -->
+          <div class="project-card">
+            <div class="card-icon">🏝️</div>
+            <div class="score-badge violet">🟢 Canlı Demo — Makine Öğrenmesi Final Projesi</div>
+            <h3>Catan Kazanan Tahmini</h3>
+            <p>
+              Yalnızca başlangıç yerleşimlerine bakarak Catan oyununu kimin
+              kazanacağını tahmin eden model. 20.000 simüle oyun ve 50 gerçek
+              oyunla eğitilen gradient boosting, test oyunlarında ROC-AUC 0.71;
+              en yüksek olasılığı verdiği oyuncu oyunların %45'ini kazanıyor
+              (rastgele tahmin %25). Tarayıcıda çalışan demo, tahtayı
+              fotoğraftan da tanıyor.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Gradient Boosting</span>
+              <span class="tag">Feature Engineering</span>
+              <span class="tag">Simülasyon</span>
+              <span class="tag">TFLite</span>
+            </div>
+            <a
+              href="https://emirhanoguz0.github.io/catan-start-win-analysis/"
+              target="_blank"
+              class="card-link"
+              >Canlı Demo →</a
+            >
+            <a
+              href="https://github.com/emirhanoguz0/catan-start-win-analysis"
+              target="_blank"
+              class="card-link"
+              >GitHub'da İncele →</a
+            >
+          </div>
+
           <!-- S6E10 -->
           <div class="project-card">
             <div class="card-icon">✈️</div>
@@ -500,12 +549,6 @@
               <span class="tag">Stacking</span>
               <span class="tag">Kaggle</span>
             </div>
-            <a
-              href="https://github.com/emirhanoguz0/kaggle-s6e10-flight-satisfaction"
-              target="_blank"
-              class="card-link"
-              >GitHub'da İncele →</a
-            >
           </div>
 
           <!-- S6E9 -->
