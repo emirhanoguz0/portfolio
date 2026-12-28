@@ -685,7 +685,19 @@ section h2 {
 
 @media (max-width: 480px) {
   .projects-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Uzun rozetler kartı genişletmesin, alt satıra geçsin */
+  .score-badge {
+    white-space: normal;
+  }
+
+  /* Menü sığmazsa linkler logonun altına iner */
+  .navbar-content {
+    flex-wrap: wrap;
+    gap: 0.35rem 0.75rem;
+    padding: 0.75rem 0.9rem;
   }
 
   .nav-links {
@@ -694,6 +706,7 @@ section h2 {
 
   .nav-links a {
     font-size: 0.72rem;
+    white-space: nowrap;
   }
 
   /* Dar ekranda sığmayan "Anasayfa" linkini gizle (logo anasayfaya gider) */
